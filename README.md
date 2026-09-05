@@ -121,4 +121,5 @@ I’m still exploring exactly where within this space I want to go deepest, but 
 If you’re working in Medical AI, computational biology, drug discovery or related research, I’m always interested in thoughtful conversations and learning from people in the field.
 
 - LinkedIn: [Fabienne Mansour](YOUR_LINKEDIN_URL)
-- ORCID: [YOUR_ORCID_ID](YOUR_ORCID_URL)
+- ORCID: [0009-0002-1861-6631](https://orcid.org/0009-0002-1861-6631)
+- Email: [fm.research@outlook.com](mailto:fm.research@outlook.com)
