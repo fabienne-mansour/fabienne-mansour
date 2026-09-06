@@ -2,8 +2,6 @@
 
 ### Medical doctor exploring what AI can really contribute to medicine and biomedical discovery.
 
-Medicine taught me to think about disease through patients, clinical reasoning and healthcare. Later, through my exposure to pharma, biotechnology and emerging uses of AI, I became curious about another side of healthcare: how data, images and molecules can also be used to understand disease, support discovery and ultimately contribute to better care.
-
 Medicine taught me to think about disease through patients, clinical reasoning and healthcare. Later, through my exposure to pharma, biotechnology and emerging uses of AI, I became curious about another side of healthcare: how data, images and molecules can also be used to understand disease, support discovery and ultimately contribute to better care. That curiosity led me from structured clinical data to molecular modelling, medical imaging and eventually generative molecular AI.
 
 This profile brings together the projects that grew from that exploration.
