@@ -22,9 +22,11 @@ This was my starting point in applied medical machine learning.
 
 At first, I assumed the process would be fairly straightforward: train a model, evaluate the result, and if the performance was high enough, consider the problem solved. This project challenged that thinking.
 
-I used structured cell-nuclei features to build a Logistic Regression model for classifying breast tumours as benign or malignant. As I evaluated the model, I became less interested in accuracy alone and more interested in what the errors actually meant.
+I used structured cell-nuclei features to build a Logistic Regression model for classifying breast tumours as benign or malignant. What changed the way I looked at the model was not simply how often it was correct, but which cases it got wrong.
 
-In this setting, a false negative could mean missing a malignant tumour. That pushed me to look more closely at sensitivity, false negatives and decision thresholds, and to understand that a strong overall metric does not automatically make a model clinically useful.
+In this setting, a false negative could mean classifying a malignant tumour as benign. That made sensitivity and false negatives particularly important and led me to explore how changing the decision threshold affected that trade-off.
+
+This was my first introduction to a question that matters much more in clinical machine learning: not all prediction errors have the same consequences.
 
 [View Project →](https://github.com/fabienne-mansour/breast-tumor-classification-ml)
 
@@ -36,11 +38,9 @@ Moving from clinical data to molecules felt like entering a different language. 
 
 I explored two different QSAR problems: predicting aqueous solubility using the ESOL dataset, and classifying BACE-1 inhibitor activity using molecular descriptors.
 
-The modelling became more interesting when the BACE-1 results were extremely strong. Rather than treating that as an automatic success, I looked more closely at the features and found that pIC50, which contains experimental activity information, could introduce data leakage.
+The BACE-1 models initially produced extremely strong results. Rather than taking that at face value, I went back to the feature set and found that pIC50, which contains experimental activity information, could introduce data leakage. I removed it and rebuilt the workflow using a cleaner feature set.
 
-That made me go back and revisit the workflow. I removed pIC50, rebuilt the feature set and also returned to the Logistic Regression baseline with a better understanding of feature scaling. The results changed in different ways across the models, which made the project much more about understanding why a result looked the way it did rather than simply choosing the highest score.
-
-It also introduced me to a broader question in drug discovery: even when a model captures molecular activity well, that does not mean the same molecule will become a safe or effective treatment.
+That experience made the project about more than model performance. It showed me how strongly the quality and meaning of the input data shape what a model appears to know, and it also opened a broader question in drug discovery: even a strong prediction of molecular activity is still a long way from a safe and effective treatment.
 
 [View Project →](https://github.com/fabienne-mansour/drug-discovery-qsar-ml)
 
