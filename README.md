@@ -26,7 +26,7 @@ I used structured cell-nuclei features to build a Logistic Regression model for 
 
 In this setting, a false negative could mean classifying a malignant tumour as benign. That made sensitivity and false negatives particularly important and led me to explore how changing the decision threshold affected that trade-off.
 
-This was my first introduction to a question that matters much more in clinical machine learning: not all prediction errors have the same consequences.
+This was where I first encountered a question that matters much more in clinical machine learning: not all prediction errors have the same consequences.
 
 [View Project →](https://github.com/fabienne-mansour/breast-tumor-classification-ml)
 
@@ -88,7 +88,7 @@ The more I explore this space, the more questions I seem to find, and I actually
 
 ## Tools I’ve Been Working With
 
-Across these projects, I’ve gradually built experience with:
+Across these projects, I’ve worked with:
 
 **Machine Learning & Data**  
 Python, pandas, NumPy, scikit-learn, XGBoost
@@ -119,6 +119,6 @@ The exact application may evolve, but the direction is clear: I want to bring my
 
 If you’re working in Medical AI, computational biology, drug discovery or related research, I’m always interested in thoughtful conversations and learning from people in the field.
 
-- LinkedIn: [Fabienne Mansour](YOUR_LINKEDIN_URL)
+- LinkedIn: [Fabienne Mansour](https://www.linkedin.com/in/fabienne-mansour/)
 - ORCID: [0009-0002-1861-6631](https://orcid.org/0009-0002-1861-6631)
 - Email: [fm.research@outlook.com](mailto:fm.research@outlook.com)
