@@ -50,13 +50,13 @@ That experience made the project about more than model performance. It showed me
 
 This was my introduction to deep learning, and the first project where getting the model to work became part of the learning itself.
 
-Working with MRI images felt much closer to medicine, but technically the project pushed me much further than the ones before it. I had to learn how to stabilise training, adapt pretrained models, work more deeply with model architecture, and eventually make Grad-CAM work well enough to explore which regions of the image were influencing its predictions. 
+Working with MRI images felt much closer to medicine, but technically the project pushed me much further than the ones before it. I had to learn how to stabilise training, adapt pretrained models, work more deeply with model architecture, and then use Grad-CAM to explore which regions of the image were influencing its predictions.
 
-As performance improved, a more interesting problem appeared. Overall accuracy was getting better, but glioma remained a difficult class. That pushed me to look beyond the headline result and pay more attention to class-specific recall, trade-offs between modelling strategies, and the reasons behind individual predictions.
+As the model improved, glioma remained the most difficult class. That made class-specific behaviour especially important and led me to look more closely at where the model was still struggling rather than treating all tumour classes as equally well learned.
 
-Once Grad-CAM was working, I could finally look beyond the final prediction and ask a different question: which areas of the MRI were influencing the model’s decision?
+Grad-CAM added another layer to that investigation by making it possible to examine which image regions were contributing to specific predictions.
 
-By the end, the question was no longer simply whether a deep learning model could classify brain MRI scans. It was also whether I could understand where it succeeded, where it still failed, and what a system like this could realistically contribute in a clinical diagnostic setting.
+This project became my first real exploration of the relationship between model performance, class-specific failure and interpretability in medical AI.
 
 [View Project →](https://github.com/fabienne-mansour/deep-learning-brain-tumour-classification)
 
