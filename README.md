@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./profile-banner.png" alt="Medical AI portfolio banner" width="100%">
+</p>
+
 # Fabienne Mansour
 
 ### Medical doctor exploring what AI can really contribute to medicine and biomedical discovery.
