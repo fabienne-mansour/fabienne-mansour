@@ -66,15 +66,13 @@ This project became my first real exploration of the relationship between model 
 
 This capstone began with a much simpler idea: use generative AI to create new molecules and show how far I had come since my first machine learning project. That plan did not last very long.
 
-As I researched current approaches in molecular generation, I moved away from LSTMs and into Transformer-based models. I had also originally planned to use a different dataset, but returning to BACE-1 gave the capstone a natural connection to Project 2. There, I had explored prediction. Here, I wanted to explore generation.
+As I explored current approaches to molecular generation, I moved toward Transformer-based models and returned to BACE-1, creating a natural connection with Project 2. There, I had explored prediction. Here, I wanted to explore generation.
 
-From that point, almost every stage of the project forced another decision. Model choices changed because of computational limits. I found myself working across different molecular representations, from SMILES to SELFIES. Package compatibility became part of the work. One model trained successfully but its generation degraded, while another required LoRA simply to make fine-tuning possible on my hardware.
+From that point, almost every stage of the project forced another decision. I worked across different molecular representations, from SMILES to SELFIES, adapted different pretrained models, and had to account for model compatibility and the computational limits of the environment I was working in. Those constraints became part of the experimental design rather than something separate from it.
 
-For a while, I was unsure whether these limitations meant the capstone was failing. Eventually, I realised they were becoming the most interesting part of it. Instead of replacing every experiment that did not behave as expected, I kept the failures, compared the models under the conditions I could realistically work with, and let those limitations shape the final research question.
+The models behaved very differently, and some of the most informative results came from experiments that did not perform as expected. Rather than replacing those outcomes, I kept them as part of the comparison.
 
-The project became less about simply generating molecules and more about understanding what successful molecular generation actually means. A model can optimise well and still generate poorly. A molecule can be valid and novel while lacking useful diversity. And a technically successful experiment can still leave important biological questions unanswered.
-
-The lesson I came away with was simple: *Successful optimisation does not necessarily translate into successful molecular generation.*
+The project ultimately became less about simply generating molecules and more about asking: what does successful molecular generation actually mean?
 
 [View Capstone →](https://github.com/fabienne-mansour/bace1-molecular-generation)
 
