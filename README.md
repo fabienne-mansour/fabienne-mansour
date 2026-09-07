@@ -76,13 +76,15 @@ The project ultimately became less about simply generating molecules and more ab
 
 [View Capstone →](https://github.com/fabienne-mansour/bace1-molecular-generation)
 
-## What I’m Exploring
+## What Keeps Me Curious
 
-I’m most curious about the places where medicine, biology and AI start to overlap.
+I’m most interested in the places where medicine, biology and AI meet.
 
-Sometimes that means medical images. Sometimes molecules. Sometimes prediction, explainability or generative models. What keeps pulling me in is the same question: what can these tools really help us understand, and where are their limits?
+The projects may move between clinical data, medical images and molecules, but the questions behind them are closely connected. What is the model actually learning? Where does it struggle, and can we understand why? And how far is a computational result from something that could genuinely matter in medicine or biomedical research?
 
-The more I explore this space, the more questions I seem to find, and I actually like that. There is still so much I want to learn.
+I like problems where the answer is not obvious and where the model is only one part of the scientific question.
+
+The more I explore this space, the more questions I seem to find, and I actually like that. There is still so much I want to understand.
 
 ## Tools I’ve Been Working With
 
@@ -102,7 +104,6 @@ RDKit, SELFIES, QSAR, medical imaging, Grad-CAM
 
 **Research Workflow**  
 Jupyter, Git, GitHub, model evaluation and scientific visualisation
-
 
 ## Where I’m Heading
 
