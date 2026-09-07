@@ -109,11 +109,11 @@ Jupyter, Git, GitHub, model evaluation and scientific visualisation
 
 Medicine is still at the centre of how I think about healthcare. What has changed is the way I imagine contributing to it.
 
-AI has given me another way to approach problems that ultimately come back to patients, whether through better clinical prediction, medical imaging, drug discovery or new ways of understanding biological data.
+AI has given me another way to approach problems that ultimately come back to patients, whether through medical imaging, better use of clinical and biological data, or new approaches to drug discovery.
 
-I want to keep developing at that intersection, bringing my medical background together with deeper technical and research experience in AI.
+I want to keep building at the intersection of medicine, biology and AI, working with people who are curious, rigorous and interested in difficult scientific problems rather than technology for its own sake. I’m especially drawn to teams where clinical or biological knowledge is part of the conversation and where computational work stays connected to the real problem being studied.
 
-I’m still exploring exactly where within this space I want to go deepest, but I know I want to contribute to work that is ambitious, scientifically thoughtful and capable of making a meaningful difference to patient care. 
+The exact application may evolve, but the direction is clear: I want to bring my medical background together with deeper technical and research experience in AI and contribute to work that is ambitious, scientifically thoughtful and capable of making a meaningful difference to patient care. 
 
 ## Let’s Connect
 
