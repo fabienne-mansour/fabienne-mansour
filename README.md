@@ -6,7 +6,7 @@
 
 **Medical doctor exploring what AI can really contribute to medicine and biomedical discovery.**
 
-Medicine taught me to think about disease through patients, clinical reasoning and healthcare. Later, through my exposure to pharma, biotechnology and emerging uses of AI, I became curious about another side of healthcare: how data, images and molecules can also be used to understand disease, support discovery and ultimately contribute to better care. That curiosity led me from structured clinical data to molecular modelling, medical imaging and eventually generative molecular AI.
+Medicine taught me to think about disease through patients, clinical reasoning and healthcare. Later, through my exposure to pharma, biotechnology and emerging uses of AI, I became curious about another side of healthcare: how data, images and molecules can also be used to understand disease, support discovery and ultimately contribute to better care. That curiosity led me from structured clinical data to molecular modelling, medical imaging and eventually generative molecular AI. More recently, I explored gene-expression changes in ageing mouse liver while developing practical skills in Linux, Git and reproducible research.
 
 This profile brings together the projects that grew from that exploration.
 
@@ -108,20 +108,23 @@ The more I explore this space, the more questions I seem to find, and I actually
 
 Across these projects, I’ve worked with:
 
-**Machine Learning & Data**  
+**Machine Learning & Data**  
 Python, pandas, NumPy, scikit-learn, XGBoost
 
-**Deep Learning**  
+**Deep Learning**  
 TensorFlow, Keras, PyTorch
 
-**Generative AI**  
+**Generative AI**  
 Hugging Face Transformers, PEFT, LoRA
 
-**Molecular & Biomedical Workflows**  
+**Molecular & Biomedical Workflows**  
 RDKit, SELFIES, QSAR, medical imaging, Grad-CAM
 
-**Research Workflow**  
-Jupyter, Git, GitHub, model evaluation and scientific visualisation
+**Computational Genomics & Statistical Analysis**  
+Bulk RNA-seq, PyDESeq2, GSEApy, Gene Ontology enrichment, statistical modelling
+
+**Programming & Research Workflow**  
+Linux (Ubuntu/WSL), Bash, Git, GitHub, Jupyter, Python virtual environments, reproducible workflows, model evaluation and scientific visualisation
 
 ## Where I’m Heading
 
