@@ -80,6 +80,10 @@ The project ultimately became less about simply generating molecules and more ab
 
 [View Capstone →](https://github.com/fabienne-mansour/bace1-molecular-generation)
 
+---
+
+## 05 · Computational Genomics & Reproducible Research
+
 ### Age-Associated Transcriptional Changes in Mouse Liver
 
 After working on several machine learning and deep learning projects, I wanted to strengthen another part of my technical foundation: understanding how biological data are prepared, analysed and interpreted, while becoming more comfortable with Linux, Git and reproducible workflows.
