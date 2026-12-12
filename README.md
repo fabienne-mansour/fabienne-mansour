@@ -80,6 +80,20 @@ The project ultimately became less about simply generating molecules and more ab
 
 [View Capstone →](https://github.com/fabienne-mansour/bace1-molecular-generation)
 
+### Age-Associated Transcriptional Changes in Mouse Liver
+
+After working on several machine learning and deep learning projects, I wanted to strengthen another part of my technical foundation: understanding how biological data are prepared, analysed and interpreted, while becoming more comfortable with Linux, Git and reproducible workflows.
+
+Using publicly available bulk RNA-seq data from Tabula Muris Senis, I investigated gene-expression differences between younger and older mouse liver samples. I worked with Linux, Python and Git to build a reproducible analysis pipeline, covering sample quality control, statistical modelling with PyDESeq2 and Gene Ontology enrichment.
+
+One of the most useful lessons came from sample quality control. An unusually low-count sample required investigation and a documented exclusion decision, while another lower-depth sample was retained and examined through sensitivity analysis. It reminded me that an analysis is only as reliable as the data and decisions behind it.
+
+The results highlighted changes in immunoglobulin-related gene expression and enrichment of fatty-acid metabolism processes. They also reinforced the importance of distinguishing statistical associations from biological mechanisms.
+
+Although my main interest remains machine learning and deep learning in medicine, this project gave me valuable practical experience with Linux, Git and reproducible scientific computing, which I want to continue using in future Medical AI projects.
+
+[View Project](https://github.com/fabienne-mansour/mouse-liver-ageing-rnaseq)
+
 ## What Keeps Me Curious
 
 I’m most interested in the places where medicine, biology and AI meet.
